@@ -69,6 +69,7 @@ Talks
 Service
 ======
 * Reviewer, CHASE 2027
+* Reviewer, TechDebt 2027
 * Sub-reviewer, SANER 2027
 
 Publications

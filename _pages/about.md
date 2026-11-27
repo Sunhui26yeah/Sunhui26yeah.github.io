@@ -23,6 +23,7 @@ News
 * Oct. 2026: Conference talk, "Evaluating Language Models on Cross-Language Code Functional Equivalence", ESEM 2026 ([slides](https://drive.google.com/file/d/1KNtEMP91WHhpD737GMlsnsGAI6dgVjYk/view?usp=share_link))
 * Mar. 2026: Received the Google Cloud Research Credits Award
 * Reviewer, CHASE 2027
+* Reviewer, TechDebt 2027
 * Sub-reviewer, SANER 2027
 
 Feel free to reach out at [hsun26@ncsu.edu](mailto:hsun26@ncsu.edu), or find me on [LinkedIn](https://www.linkedin.com/in/huisun2022/) and [Google Scholar](https://scholar.google.com/citations?user=Bto0WEoAAAAJ&hl=en&oi=ao).
