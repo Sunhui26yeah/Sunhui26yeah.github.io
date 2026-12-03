@@ -5,6 +5,7 @@ category: conferences
 permalink: /publication/2024-isvlsi-iot-privacy
 excerpt: 'Proposes a hardware-software co-design approach that leverages naturally occurring hardware noise from transistor degradation as a low-power, computing-free source of noise for Local Differential Privacy.'
 date: 2024-06-01
+authors: 'Hui Sun, Kyle Mooney, Mario Renteria-Pinon, Tingxiang Ji, Hritom Das, Na Gong, and Jianqing Liu'
 venue: 'IEEE Computer Society Annual Symposium on VLSI (ISVLSI)'
 citation: 'Hui Sun, Kyle Mooney, Mario Renteria-Pinon, Tingxiang Ji, Hritom Das, Na Gong, and Jianqing Liu. (2024). &quot;Low-power and Computing-free Privacy Design for IoT Systems.&quot; <i>IEEE Computer Society Annual Symposium on VLSI (ISVLSI)</i>.'
 ---

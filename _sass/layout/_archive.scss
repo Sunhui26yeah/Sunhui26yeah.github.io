@@ -243,3 +243,74 @@
     }
   }
 }
+
+/* ==========================================================================
+   Compact publication list
+   ========================================================================== */
+
+.pub-section {
+  margin: 1.6em 0 0.6em;
+  padding-bottom: 0.3em;
+  font-size: $type-size-5;
+  font-weight: bold;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.archive .pub-item a,
+.pub-item a {
+  text-decoration: none;
+}
+
+.pub-item {
+  margin: 0 0 0.95em;
+  padding-left: 0.8em;
+  border-left: 2px solid var(--global-border-color);
+  font-size: 0.82em;
+  line-height: 1.45;
+
+  &__title {
+    font-weight: bold;
+    font-size: 1.05em;
+
+    a { color: var(--global-text-color); }
+    a:hover { color: var(--global-link-color); text-decoration: underline; }
+  }
+
+  &__authors {
+    color: var(--global-text-color-light);
+
+    strong { color: var(--global-text-color); }
+  }
+
+  &__meta {
+    color: var(--global-text-color-light);
+  }
+
+  &__venue { font-style: italic; }
+
+  &__link {
+    margin-left: 0.4em;
+    font-size: 0.95em;
+  }
+}
+
+.pub-badge {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.45em;
+  border-radius: 3px;
+  font-size: 0.8em;
+  font-weight: bold;
+  line-height: 1.6;
+  vertical-align: 1px;
+  border: 1px solid currentColor;
+
+  &--accepted { color: #2e7d32; }
+  &--under-review { color: #b26a00; }
+}

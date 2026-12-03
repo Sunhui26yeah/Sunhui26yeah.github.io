@@ -5,6 +5,7 @@ category: conferences
 permalink: /publication/2026-cross-language-code-functional-equivalence
 excerpt: 'Introduces PolyHuman, the first dataset for evaluating cross-language code functional equivalence on human-written code, and shows LLMs are far less reliable on human-written code than on synthetic code.'
 date: 2026-05-01
+authors: 'Hui Sun, Anderson Uchôa, Rohit Gheyi, and Wesley K. G. Assunção'
 venue: 'International Symposium on Empirical Software Engineering and Measurement (ESEM 2026)'
 citation: 'Hui Sun, Anderson Uchôa, Rohit Gheyi, and Wesley K. G. Assunção. (2026). &quot;Evaluating Language Models on Cross-Language Code Functional Equivalence.&quot; <i>International Symposium on Empirical Software Engineering and Measurement (ESEM 2026)</i>. Google Cloud Research Award Supported.'
 ---

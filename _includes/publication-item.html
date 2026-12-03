@@ -1,0 +1,29 @@
+{% include base_path %}
+{% assign venue_lc = post.venue | downcase %}
+{% if post.status %}
+  {% assign pub_status = post.status %}
+{% elsif venue_lc contains "under review" %}
+  {% assign pub_status = "Under Review" %}
+{% else %}
+  {% assign pub_status = nil %}
+{% endif %}
+{% assign pub_venue = post.venue | remove: " — Under Review" %}
+{% if pub_venue == "Under Review" %}{% assign pub_venue = nil %}{% endif %}
+{% assign pub_year = post.date | date: "%Y" %}
+{% if post.year %}{% assign pub_year = post.year %}{% endif %}
+<li class="pub-item">
+  <div class="pub-item__title">
+    <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a>
+  </div>
+  {% if post.authors %}
+  <div class="pub-item__authors">{{ post.authors | replace: "Hui Sun", "<strong>Hui Sun</strong>" }}</div>
+  {% endif %}
+  <div class="pub-item__meta">
+    {% if pub_venue %}<span class="pub-item__venue">{{ pub_venue }}</span>{% endif -%}
+    {%- unless pub_status == "Under Review" %}<span class="pub-item__year">, {{ pub_year }}</span>{% endunless %}
+    {% if pub_status %}<span class="pub-badge pub-badge--{{ pub_status | slugify }}">{{ pub_status }}</span>{% endif %}
+    {% if post.paperurl %}<a class="pub-item__link" href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+    {% if post.slidesurl %}<a class="pub-item__link" href="{{ post.slidesurl }}">[Slides]</a>{% endif %}
+    {% if post.bibtexurl %}<a class="pub-item__link" href="{{ post.bibtexurl }}">[BibTeX]</a>{% endif %}
+  </div>
+</li>

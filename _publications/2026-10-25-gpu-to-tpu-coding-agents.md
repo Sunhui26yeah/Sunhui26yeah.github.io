@@ -5,6 +5,7 @@ category: manuscripts
 permalink: /publication/2026-gpu-to-tpu-coding-agents
 excerpt: 'An empirical study of using Claude Code to migrate ten PyTorch ML research projects from NVIDIA GPUs to Google Cloud TPUs, assessing whether each migration runs, preserves numerical behavior, executes on the intended hardware, keeps the project goal, and performs acceptably. Currently under review.'
 date: 2026-10-25
+authors: 'Hui Sun, Anderson Uchôa, and Wesley K. G. Assunção'
 venue: 'International Conference on Software Engineering, Software Engineering in Practice (ICSE-SEIP 2027) — Under Review'
 paperurl: 'https://arxiv.org/abs/2610.34422'
 citation: 'Hui Sun, Anderson Uchôa, and Wesley K. G. Assunção. &quot;From GPU to TPU with Coding Agents: What Works, What Fails, and What It Costs?&quot; arXiv:2610.34422, 2026. [Under Review at ICSE-SEIP 2027]'

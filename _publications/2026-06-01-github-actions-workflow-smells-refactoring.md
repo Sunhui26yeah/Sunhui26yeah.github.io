@@ -5,6 +5,7 @@ category: manuscripts
 permalink: /publication/2026-github-actions-workflow-smells-refactoring
 excerpt: 'An empirical study of lightweight agentic LLM pipelines that both detect and refactor GitHub Actions configuration smells, comparing a joint detect-and-refactor agent against a decomposed detect-then-refactor pipeline. Currently under review.'
 date: 2026-06-01
+authors: 'Anderson Uchôa, Jhefferson Souza, Emanuel Ávila, Gabriel Silva, Kevin Lira, Nelson Araújo, Arthur Cordeiro, Hui Sun, Rohit Gheyi, and Wesley K. G. Assunção'
 venue: 'ACM International Conference on the Foundations of Software Engineering (FSE 2027) — Under Review'
 citation: 'Anderson Uchôa, Jhefferson Souza, Emanuel Ávila, Gabriel Silva, Kevin Lira, Nelson Araújo, Arthur Cordeiro, Hui Sun, Rohit Gheyi, and Wesley K. G. Assunção. &quot;GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub Actions Workflow Smells.&quot; [Under Review at FSE 2027]'
 ---
