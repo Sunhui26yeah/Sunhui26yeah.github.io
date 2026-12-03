@@ -7,7 +7,6 @@ excerpt: 'An empirical study of whether the representation through which a GitHu
 date: 2026-09-27
 authors: 'Anderson Uchôa, Jhefferson Souza, Emanuel Ávila, Hui Sun, Rohit Gheyi, and Wesley K. G. Assunção'
 venue: 'IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER 2027)'
-status: 'Accepted'
 year: 2027
 citation: 'Anderson Uchôa, Jhefferson Souza, Emanuel Ávila, Hui Sun, Rohit Gheyi, and Wesley K. G. Assunção. &quot;Same Workflow, Different Representation: Effects on LLM-Based GitHub Actions Smell Detection.&quot; <i>IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER 2027)</i>. [Accepted]'
 ---
