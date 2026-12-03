@@ -21,7 +21,7 @@
   <div class="pub-item__meta">
     {% if pub_venue %}<span class="pub-item__venue">{{ pub_venue }}</span>{% endif -%}
     {%- unless pub_status == "Under Review" %}<span class="pub-item__year">, {{ pub_year }}</span>{% endunless %}
-    {% if pub_status %}<span class="pub-badge pub-badge--{{ pub_status | slugify }}">{{ pub_status }}</span>{% endif %}
+    {% if pub_status and pub_status != "Under Review" %}<span class="pub-badge pub-badge--{{ pub_status | slugify }}">{{ pub_status }}</span>{% endif %}
     {% if post.paperurl %}<a class="pub-item__link" href="{{ post.paperurl }}">[Paper]</a>{% endif %}
     {% if post.slidesurl %}<a class="pub-item__link" href="{{ post.slidesurl }}">[Slides]</a>{% endif %}
     {% if post.bibtexurl %}<a class="pub-item__link" href="{{ post.bibtexurl }}">[BibTeX]</a>{% endif %}
