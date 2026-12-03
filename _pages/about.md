@@ -19,6 +19,7 @@ My current work focuses on evaluating and understanding the failure modes of lar
 
 News
 ======
+* Dec. 2026: Preliminary oral examination, "Judging Equivalence in AI-Driven Code Migration", NC State University ([slides](https://drive.google.com/file/d/1rt19JaMWgn27riCc6r3su10XZhqRYqDi/view?usp=sharing))
 * Nov. 2026: Guest lecture, "Beyond Execution: Behavioral Pitfalls, Empirical Insights, and Industrial Deployment of Reliable Coding Agents", AIOps course, Polytechnique Montréal ([slides](https://drive.google.com/file/d/1EKl9a_LKeV4ZxX1C402EughRXGuEWzUo/view?usp=sharing))
 * Oct. 2026: Conference talk, "Evaluating Language Models on Cross-Language Code Functional Equivalence", ESEM 2026 ([slides](https://drive.google.com/file/d/1KNtEMP91WHhpD737GMlsnsGAI6dgVjYk/view?usp=share_link))
 * Mar. 2026: Received the Google Cloud Research Credits Award
